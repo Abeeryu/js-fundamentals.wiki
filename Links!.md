@@ -25,3 +25,5 @@
 7. https://www.nngroup.com/articles/theory-user-delight/
 
 8. https://dribbble.com/stories/2020/07/27/disney-principles-of-animation-ui-interactions
+
+9. [learnjavascript.online](https://learnjavascript.online/)
